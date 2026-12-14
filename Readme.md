@@ -1,4 +1,4 @@
-# Ultrsonnic Guided Waves SHM test bench : Damages detection and localization
+# Guided Waves ML-based SHM test bench : Damage detection and localization
 
 ## Contents
 
@@ -191,9 +191,9 @@ Contents of **Train** set  depend on : `TRAIN_ON` :
 With the `leave_position_out` protocol, the parameter `positions` defines folds :
 
 ```json
-"positions": ["D4", "D16"]                     // two folds
-"positions": [["D1", "D2", "D3", "D4"]]        // one folds, 4 positions exclude of training 
-"positions": [[65, 400]]                       // position cordinnates in mm
+"positions": ["D4", "D16"]                // two folds
+"positions": [["D1", "D2", "D3", "D4"]]   // one folds, 4 positions exclude of training 
+"positions": [[65, 400]]                  // position cordinnates in mm
 ```
 
 Chexk on every split : 
@@ -446,4 +446,4 @@ Based on ***Unsupervised learning framework for temperature compensated damage i
 - **OGW-2 :** only 4 damages locations, very limited for localization training.
 
 **Future directions**
-- Combining OGW-1 (many locations) and OGW-2 (many measurements): same plate, separate healthy baselines per campaign, and location balancing.
+- Combining OGW-1 (many locations) and OGW-2 (many measurements) : same plate, separate healthy baselines per campaign, and location balancing.
