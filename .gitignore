@@ -7,3 +7,5 @@ src/features/__pycache__/
 src/learning/__pycache__/
 src/methods/__pycache__/
 src/models/__pycache__/
+datasets/OGW/
+datasets/Yuan/
